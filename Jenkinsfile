@@ -1,7 +1,7 @@
 #!/usr/bin/env groovy
 // vim: ft=Jenkinsfile
 
-node('go1.17') {
+node('go1.27') {
 	container('run'){
 		def newTag = ''
 		def tag = ''
