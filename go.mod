@@ -2,6 +2,8 @@ module github.com/fortnoxab/http-client-exporter
 
 go 1.27
 
+toolchain go1.27.5
+
 require (
 	github.com/fortnoxab/ginprometheus v0.0.0-20211026110220-d3da4ce1dc2b
 	github.com/gin-gonic/gin v1.12.0
